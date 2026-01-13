@@ -1,1 +1,19 @@
-#Your Json Formated Cookies Here
+{
+  "status": "success",
+  "from_date": "13/01/2026",
+  "to_date": "13/01/2025",
+  "limit": "20",
+  "sms_stats": {
+    "count_sms": "50",
+    "paid_sms": "30",
+    "unpaid_sms": "20",
+    "revenue": "25.50"
+  },
+  "otp_messages": [
+    {
+      "range": "+1",
+      "phone_number": "+1234567890",
+      "otp_message": "Your OTP is 123456"
+    }
+  ]
+}
