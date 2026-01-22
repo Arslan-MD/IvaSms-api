@@ -1,1 +1,80 @@
-#Your Json Formated Cookies Here
+[
+    {
+        "domain": ".ivasms.com",
+        "expirationDate": 1776837669,
+        "hostOnly": false,
+        "httpOnly": false,
+        "name": "_fbp",
+        "path": "/",
+        "sameSite": "lax",
+        "secure": false,
+        "session": false,
+        "storeId": null,
+        "value": "fb.1.1767550608109.356596990569751443"
+    },
+    {
+        "domain": ".ivasms.com",
+        "expirationDate": 1769061720,
+        "hostOnly": false,
+        "httpOnly": false,
+        "name": "_gat_gtag_UA_191466370_1",
+        "path": "/",
+        "sameSite": null,
+        "secure": false,
+        "session": false,
+        "storeId": null,
+        "value": "1"
+    },
+    {
+        "domain": ".ivasms.com",
+        "expirationDate": 1769148069,
+        "hostOnly": false,
+        "httpOnly": false,
+        "name": "_gid",
+        "path": "/",
+        "sameSite": null,
+        "secure": false,
+        "session": false,
+        "storeId": null,
+        "value": "GA1.2.283905029.1769061660"
+    },
+    {
+        "domain": "www.ivasms.com",
+        "expirationDate": 1769068869.082873,
+        "hostOnly": true,
+        "httpOnly": false,
+        "name": "XSRF-TOKEN",
+        "path": "/",
+        "sameSite": "lax",
+        "secure": false,
+        "session": false,
+        "storeId": null,
+        "value": "eyJpdiI6IkIySEQ3WkFOamoxOTJRQlVEK1lhZWc9PSIsInZhbHVlIjoiSmRLbjFnS1hMUDhoU1RNVHkzWjNuc1FaMk5yK09kVmFhczkxM0RnMEpqS2hsR3QvSjM2Uy9tNnN5MytKQ0g5aUR0bE1jam55blJHOTcrVVZKMUc0LzVBclVRNnoraTdlSW01TElHUXI0SHFaZHY1aHlPa0hCT2hCVmxMVkJOUzMiLCJtYWMiOiI5NGRkMGFkMmRmOThhNjNlZTY5ZDAxYTAwMGMzYWRiODgyZThkMDhlODVkMjc5NGU2YTdlMDFhYTkxNGFmNGEyIiwidGFnIjoiIn0%3D"
+    },
+    {
+        "domain": ".ivasms.com",
+        "expirationDate": 1803621669.420666,
+        "hostOnly": false,
+        "httpOnly": false,
+        "name": "_ga",
+        "path": "/",
+        "sameSite": null,
+        "secure": false,
+        "session": false,
+        "storeId": null,
+        "value": "GA1.2.2008011849.1767550641"
+    },
+    {
+        "domain": "www.ivasms.com",
+        "expirationDate": 1769068869.083892,
+        "hostOnly": true,
+        "httpOnly": true,
+        "name": "ivas_sms_session",
+        "path": "/",
+        "sameSite": "lax",
+        "secure": false,
+        "session": false,
+        "storeId": null,
+        "value": "eyJpdiI6ImYrVVptRk45eEZ3ZlFXVkV5NEp4aHc9PSIsInZhbHVlIjoiM2VsdERFVHRwNDNNTXpyZFlaTkdvMm5HV3lOdzlxWllCOG45U3QySzRHRmVuVTV5bTN3ZTZRYXp1NU03YklvdTk0Tzg3TGtuMDBaODhNUjFkbHZDOExHTGppTW5jYURnTFRWdlhVRVpiemo4L3RLSHBhRlp1ZjFqR3BuRnNtNUMiLCJtYWMiOiJiZmY5ODZiNDIzZGM2MzRmNTkyNDQ0MDc4MmJiMWYwZWExMmEwZDM5M2NjNmI2ODYxYWNmNmMzMzE3MzFjODg4IiwidGFnIjoiIn0%3D"
+    }
+]
