@@ -85,14 +85,35 @@ class IVASSMSClient:
             return None
 
     def login_with_cookies(self, cookies_file="cookies.json"):
+        """FIXED: Handles list values in cookies"""
         logger.debug("Attempting to login with cookies")
         cookies = self.load_cookies(cookies_file)
         if not cookies:
             logger.error("No valid cookies loaded")
             return False
         
+        # FIX: Convert all cookie values to strings
         for name, value in cookies.items():
-            self.scraper.cookies.set(name, value, domain="www.ivasms.com")
+            try:
+                # Handle different value types
+                if isinstance(value, list):
+                    # If it's a list, take the first element
+                    cookie_value = str(value[0]) if value else ''
+                elif isinstance(value, (dict, bool)):
+                    cookie_value = str(value)
+                elif value is None:
+                    cookie_value = ''
+                else:
+                    cookie_value = str(value)
+                
+                self.scraper.cookies.set(name, cookie_value, domain="www.ivasms.com")
+            except Exception as e:
+                logger.warning(f"Could not set cookie {name}: {e}")
+                # Try without domain
+                try:
+                    self.scraper.cookies.set(name, str(value))
+                except:
+                    pass
         
         try:
             response = self.scraper.get(f"{self.base_url}/portal/sms/received", timeout=10)
